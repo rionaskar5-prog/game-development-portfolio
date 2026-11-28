@@ -5,7 +5,7 @@
 
 Welcome to my Game QA portfolio! I am a second-year BSc (Hons) Computer Science and Game Development student at ICAT Design and Media.
 
-I am building practical experience in manual game testing, functional testing, gameplay observation, and bug reporting.
+I am building practical experience in manual game testing, functional testing, gameplay observation, and bug reporting while developing my own Unity projects.
 
 ---
 
@@ -29,6 +29,7 @@ I am building practical experience in manual game testing, functional testing, g
 - Unity (Beginner)
 - C# (Beginner)
 - Player Movement and Collision Testing
+- Game Development
 
 ---
 
@@ -38,13 +39,37 @@ I am building practical experience in manual game testing, functional testing, g
 
 - **Engine:** Unity
 - **Status:** In Development
-- **Testing Focus:** Movement, controls, collision, and physics.
+
+**Current Development Progress:**
+
+- Implemented basic tank movement controls.
+- Implemented camera functionality.
+- Approximately 40% of the map development completed.
+- Implemented shooting functionality.
+- Added sound and visual effects.
+
+**Testing Focus:**
+- Tank movement and controls.
+- Camera behaviour.
+- Shooting functionality.
+- Collision detection.
+- Physics behaviour.
+- Gameplay testing.
 
 ### 2. 2D Adventure Game
 
 - **Engine:** Unity
-- **Status:** In Development
-- **Planned Testing:** Player movement, jump mechanics, collision, and level boundaries.
+- **Status:** Planned / Not Started
+
+This is a planned personal game development project.
+
+---
+
+## Project Screenshots
+
+### 3D Tank Shooter — Unity Terrain Development
+
+![Tank Map Development](Screenshots/tank-map-development.png)
 
 ---
 
@@ -52,16 +77,19 @@ I am building practical experience in manual game testing, functional testing, g
 
 My recorded tank movement testing includes:
 
-- Forward and backward movement
-- Left and right controls
-- Stopping behaviour
-- Collision with solid obstacles
-- Simultaneous movement and turning
+- Forward and backward movement.
+- Left and right controls.
+- Stopping behaviour.
+- Collision with solid obstacles.
+- Simultaneous movement and turning.
 
 **Recorded Test Results:**
-- Total test cases: 7
-- Passed: 7
-- Failed: 0
+
+| Metric | Result |
+|---|---:|
+| Total test cases | 7 |
+| Passed | 7 |
+| Failed | 0 |
 
 These results represent the scenarios tested during my recorded testing session.
 
@@ -77,16 +105,17 @@ These results represent the scenarios tested during my recorded testing session.
 - **Observation:** The tank body sometimes rises above the ground at high speed near obstacles and eventually falls back down.
 - **Status:** Observed intermittently; root cause not investigated.
 
-### Historical Game Testing
+### Historical Game Testing — The Next Hunter
 
-Informal gameplay testing experience with **The Next Hunter**.
+Game link: https://pritamber.itch.io/the-next-hunter
 
-Historical observations included:
-- Repeated jumping allowing the player to reach above the visible map.
-- Player name appearing far away from the player object.
-- Unexpected behaviour associated with collider interactions.
+Informal gameplay testing observations included:
 
-These observations are based on recollection from approximately one year ago and have not been recently retested.
+- Repeated jumping appeared to allow the player to reach above the visible map.
+- Player name appeared far away from the player object.
+- Unexpected behaviour was noticed in connection with collider interactions.
+
+**Testing note:** These observations are based on recollection from approximately one year ago and have not been recently retested. No screenshots or formal test records were retained.
 
 ---
 
@@ -94,9 +123,9 @@ These observations are based on recollection from approximately one year ago and
 
 Explore my Game QA testing work:
 
-- 📄 [Download My Game QA Portfolio](Riyon_Naskar_Game_QA_Portfolio.pdf)
-- 🧪 [View Test Cases](Test-Cases/README.md)
-- 🐞 [View Bug Reports](Bug-Reports/README.md)
+- [Download My Game QA Portfolio](Riyon_Naskar_Game_QA_Portfolio.pdf)
+- [View Test Cases](Test-Cases/README.md)
+- [View Bug Reports](Bug-Reports/README.md)
 
 ---
 
@@ -129,7 +158,6 @@ BSc (Hons) Computer Science and Game Development
 ## Contact
 
 - **Email:** rionaskar5@gmail.com
-- **Location:** Hyderabad, Telangana, India
 
 ---
 
