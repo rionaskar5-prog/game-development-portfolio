@@ -70,6 +70,7 @@ This is a planned personal game development project.
 ### 3D Tank Shooter — Unity Terrain Development
 
 ![Tank Map Development](Screenshots/tank-map-development.png)
+![Tank Map Development](Screenshots/tank-map-development2.png)
 
 ---
 
