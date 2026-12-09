@@ -1,165 +1,114 @@
+# Riyon Naskar — Game Development Portfolio
 
-# Riyon Naskar — Game QA Portfolio
+**Unity Game Developer | Gameplay Programming | C#**
 
-**Aspiring Game QA Tester | Manual Testing | Game Development**
+I am a second-year B.Sc. (Hons) Computer Science and Game Development student at ICAT Design and Media, building practical experience with Unity through gameplay prototypes and personal projects.
 
-Welcome to my Game QA portfolio! I am a second-year BSc (Hons) Computer Science and Game Development student at ICAT Design and Media.
-
-I am building practical experience in manual game testing, functional testing, gameplay observation, and bug reporting while developing my own Unity projects.
+I am interested in gameplay programming, player controls, physics-based interactions, enemy behaviour, and developing complete playable experiences.
 
 ---
 
 ## About Me
 
 - **Location:** Hyderabad, Telangana, India
-- **Education:** BSc (Hons) Computer Science and Game Development
-- **Expected Graduation:** 2029
-- **Game Engine:** Unity
-- **Programming Language:** C# (Beginner)
-
----
+- **Education:** B.Sc. (Hons), Computer Science and Game Development — ICAT Design and Media
+- **Current year:** Second year
+- **Expected graduation:** 2029
+- **Game engine:** Unity 6.3
+- **Programming:** C# fundamentals
 
 ## Technical Skills
 
-- Manual Game Testing
-- Functional Testing
-- Gameplay Observation
-- Bug Identification
-- Basic Bug Reporting
-- Unity (Beginner)
-- C# (Beginner)
-- Player Movement and Collision Testing
-- Game Development
+- Unity Editor and component-based workflows
+- C# fundamentals
+- Rigidbody physics, colliders and prefabs
+- Player movement and camera follow
+- Projectile shooting, collision and damage systems
+- NavMesh / NavMeshAgent and raycasts
+- Particle systems and AudioSource
+- TextMeshPro and the new Input System
+- Git and GitHub
 
 ---
 
 ## Projects
 
-### 1. 3D Tank Shooter
+### 1. Drone Shooter
 
-- **Engine:** Unity
-- **Status:** In Development
+**Engine:** Unity 6.3  
+**Type:** 3D drone-combat prototype  
+**Context:** iPAGE Group Unity Developer Intern technical assessment  
+**Status:** Prototype completed
 
-**Current Development Progress:**
+A 3D combat prototype in which the player pilots a drone, aims and fires missiles at destructible targets while enemy soldiers patrol the environment and engage the player.
 
-- Implemented basic tank movement controls.
-- Implemented camera functionality.
-- Approximately 40% of the map development completed.
-- Implemented shooting functionality.
-- Added sound and visual effects.
+**Gameplay systems**
+- Rigidbody-based drone flight with keyboard controls.
+- Mouse aiming and third-person follow camera.
+- Missile prefab with collision detection, area damage, explosion particles and audio.
+- Enemy soldier patrol using NavMesh waypoints, range detection and raycast line-of-sight checks.
+- Enemy aiming and projectile attacks.
+- Destructible targets, drone health, game-over and restart flow.
+- UI controls text, muzzle flash, missile trail and explosion effects.
 
-**Testing Focus:**
-- Tank movement and controls.
-- Camera behaviour.
-- Shooting functionality.
-- Collision detection.
-- Physics behaviour.
-- Gameplay testing.
+**Known bugs / limitations**
+- Enemy AI locates the drone through walls and keeps shooting at the wall.
+- Placeholder drone model.
+- No graphics/materials.
 
-### 2. 2D Adventure Game
+**Screenshots**
 
-- **Engine:** Unity
-- **Status:** Planned / Not Started
+![Drone Shooter gameplay](https://raw.githubusercontent.com/rionaskar5-prog/Drone-Shooter-Unity-Prototype/main/Screenshots/gameplay.png)
 
-This is a planned personal game development project.
+![Drone Shooter enemy](https://raw.githubusercontent.com/rionaskar5-prog/Drone-Shooter-Unity-Prototype/main/Screenshots/enemy.png)
 
----
+![Drone Shooter game over](https://raw.githubusercontent.com/rionaskar5-prog/Drone-Shooter-Unity-Prototype/main/Screenshots/gameover.png)
 
-## Project Screenshots
-
-### 3D Tank Shooter — Unity Terrain Development
-
-![Tank Map Development](Screenshots/tank-map-development.png)
-![Tank Map Development](Screenshots/tank-map-development2.png)
+**Project repository:** [Drone-Shooter-Unity-Prototype](https://github.com/rionaskar5-prog/Drone-Shooter-Unity-Prototype)
 
 ---
 
-## Game QA Testing
+### 2. 3D Tank Shooter
 
-My recorded tank movement testing includes:
+**Engine:** Unity  
+**Type:** Personal 3D game project  
+**Status:** In development
 
-- Forward and backward movement.
-- Left and right controls.
-- Stopping behaviour.
-- Collision with solid obstacles.
-- Simultaneous movement and turning.
+A personal tank game project focused on vehicle controls, combat interactions and environment development.
 
-**Recorded Test Results:**
+**Current development**
+- Tank movement and camera functionality.
+- Shooting mechanics, sound and visual effects.
+- Partial environment and map development.
+- Developer-recorded movement checks: 7 passed and 0 failed across the scenarios tested, including directional movement, stopping, obstacle collision and simultaneous movement/turning.
 
-| Metric | Result |
-|---|---:|
-| Total test cases | 7 |
-| Passed | 7 |
-| Failed | 0 |
+**Known issue under investigation:** The tank body intermittently lifts off the ground near obstacles at high speed, then falls back down. The cause has not yet been confirmed.
 
-These results represent the scenarios tested during my recorded testing session.
+**Screenshots**
 
----
+![Tank environment development](Screenshots/tank-map-development.png)
 
-## Bug Reports
-
-### BUG-001: Tank Temporarily Floats Near Obstacles
-
-- **Project:** 3D Tank Shooter
-- **Category:** Gameplay / Physics
-- **Severity:** Tentatively Medium
-- **Observation:** The tank body sometimes rises above the ground at high speed near obstacles and eventually falls back down.
-- **Status:** Observed intermittently; root cause not investigated.
-
-### Historical Game Testing — The Next Hunter
-
-Game link: https://pritamber.itch.io/the-next-hunter
-
-Informal gameplay testing observations included:
-
-- Repeated jumping appeared to allow the player to reach above the visible map.
-- Player name appeared far away from the player object.
-- Unexpected behaviour was noticed in connection with collider interactions.
-
-**Testing note:** These observations are based on recollection from approximately one year ago and have not been recently retested. No screenshots or formal test records were retained.
-
----
-
-## Portfolio Navigation
-
-Explore my Game QA testing work:
-
-- [Download My Game QA Portfolio](Riyon_Naskar_Game_QA_Portfolio.pdf)
-- [View Test Cases](Test-Cases/README.md)
-- [View Bug Reports](Bug-Reports/README.md)
+![Tank environment development - second view](Screenshots/tank-map-development2.png)
 
 ---
 
 ## Education
 
-**ICAT Design and Media**
+**ICAT Design and Media**  
+B.Sc. (Hons), Computer Science and Game Development  
+Second-year student · Expected graduation: 2029
 
-BSc (Hons) Computer Science and Game Development
+## Career Focus
 
-- Current Year: Second Year
-- Expected Graduation: 2029
-
----
-
-## Career Interests
-
-- Game QA Tester Intern
-- Manual Software Testing Intern
-- Junior Game Testing Intern
-- Game Development Intern
-
-**Availability:** Part-time, 15–20 hours per week
-
-**Preferred Location:** Hyderabad or Remote
-
-**Compensation:** Paid opportunities preferred; open to worthwhile unpaid opportunities.
-
----
+Unity Game Developer / Junior Game Programmer. Interested in gameplay programming, player controls, physics-based interactions, AI behaviours and building playable prototypes.
 
 ## Contact
 
 - **Email:** rionaskar5@gmail.com
+- **Phone:** 8240220402
+- **Location:** Hyderabad, Telangana, India
+- **GitHub:** [github.com/rionaskar5-prog](https://github.com/rionaskar5-prog)
 
 ---
 
-Thank you for visiting my portfolio!
+*This portfolio presents academic and personal game development work. Project status and known limitations are stated as currently known; work in progress is not presented as completed.*
